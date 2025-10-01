@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "387807848125",
+    "project_id": "realp1",
+    "storage_bucket": "realp1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:387807848125:android:7732bcaff395a568dab9d4",
+        "android_client_info": {
+          "package_name": "com.example.realp1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnYNWwZUZt25EZ53ODywB-Wvi6_rbtGpg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
